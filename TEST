@@ -1,0 +1,41 @@
+# Evaluacion_Markdown-BrissaSandoval
+#Markdown
+**Proceso de confiugracion:**
+1. Abri gitHub
+2. Inicie sesion
+3. Cree un nuevo repositorio
+4. Coloque el nombre asignado por el docente
+5. Habilite la opcion de que sea publico el archivo
+6. Habilite la opcion de que el archivo sea README.md
+
+**Preguntas:** 
+*¿Qué es un archivo de Markdown y para qué sirve?*
+Es un archivo de texto plano que utiliza una sintaxis de marcado muy simple para 
+añadir formato (negrita, listas, titulos) sin necesidad de herramientas conplejas.
+Sirve para escribir rapido sin necesidad de estar buscando una herramienta digital 
+que cumpla con la necesidad que se tiene en el momento de escribir.
+
+*¿Cuál es el propósito del archivo README.md en un repositorio?*
+*Es explicar a las personas la funcion del codigo y como usarlo de forma mas comoda y entendible*
+
+**Sintaxis de Markdown**
+- Titulos:
+H1: Se coloca # al inicio para el titulo principal
+H2: Se coloca ## al inicio para el titulo de seccion
+H3: Se coloca ### al incio para el subtitulo
+- Listas:
+Ordenadada: Se coloca el nunmero incial es decir 1 y el sistema
+coloca los demas sirve para enumeras pasos
+Desordenada: Se coloca "-" para elementos
+- Letra:
+Cursiva: Se coloca * al inicio y final de la frase
+Negrita: Se coloca ** al incio y final de la frase
+- Insertar un enlace:
+Enlace: Se coloca corchetes al inicio y fin del texto
+luego parentesis donde va a estar el link que se desee indicar
+
+
+
+
+
+   
